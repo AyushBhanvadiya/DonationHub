@@ -1,0 +1,13 @@
+{
+    "name": "donationhub/email-system",
+    "description": "Email system for DonationHub",
+    "require": {
+        "phpmailer/phpmailer": "^6.9"
+    },
+    "autoload": {
+        "psr-4": {
+            "DonationHub\\": "src/"
+        }
+    }
+}
+
